@@ -1,0 +1,37 @@
+# Ambientes virtuais Python
+.venv/
+venv/
+env/
+ENV/
+
+# Arquivos compilados e cache do Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Variáveis de ambiente e segredos (Tokens do Slack)
+.env
+.env.*
+!.env.example
+
+# Banco de dados local SQLite (dados e snippets dos usuários)
+*.db
+*.sqlite
+*.sqlite3
+templates.db
+
+# IDEs e Editores
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Sistema Operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
