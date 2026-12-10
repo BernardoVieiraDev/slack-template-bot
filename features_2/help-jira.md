@@ -36,3 +36,20 @@ Melhorar o bot do Help Jira para um tipo de resposta específico: cards que cheg
 
 - Como o tema é delicado, a resposta vai primeiro para um canal privado, perguntando se está certa e pode ser enviada.
 - Avaliar a viabilidade.
+
+
+
+
+• 08/12/2026 – Montar o bot com uma arquitetura de ferramentas (tools), para suportar funcionalidades mais complexas. Exemplo: identificar que um card está parado e é de um projeto sem relação com o time, descobrir o solution group e mandar os nomes dos responsáveis para ajudar a pessoa.
+• 08/12/2026 – Tornar algumas funcionalidades desativáveis, para desligar uma que estiver se comportando errado. Em aberto: desativar no código ou por fora (configuração), permitindo desligar em tempo real.
+• 08/12/2026 – Documentar bastante o bot: como funciona, as ferramentas, para quais tópicos está mapeado e o código. Ver também o tópico Skill e agente de documentação.
+• 09/12/2026 – Ferramentas como pasta tools no código, cada uma resolvendo um problema diferente; o bot chama a ferramenta sozinho quando identifica o tipo de solicitação. Exemplo: card de outro grupo (ex.: GBD) parado e enviado ao Help Jira por engano → o bot consulta o Solution Group e informa quem atende.
+• 09/12/2026 – Cada ferramenta com três modos: automático (identifica e já executa), semiautomático (identifica e pergunta ao time antes) e desativado. Os modos são configurados numa interface, sem alterar o código. Resolve o ponto em aberto de 08/12 sobre desativar por fora.
+• 09/12/2026 – Editar também o payload e os tópicos pela mesma interface, para adicionar tópicos sem mexer no código.
+• 09/12/2026 – O bot poder acionar automações do Jira como ferramentas. Novas automações são cadastradas por formulário ou configuração, sem alterar o código. Em aberto: como fazer essa personalização.
+• 09/12/2026 – Canal de aprovação: quando o bot não tem certeza se deve acionar uma automação, manda a solicitação num canal com botões de aprovar ou negar, como na aprovação de apps.
+• 09/12/2026 – Auto-melhoria: mensagens que o bot não identifica vão para um canal com as opções de tópico que ele deveria ter escolhido; eu marco a certa e ele registra num .md ou documentação, para depois melhorar o código ou criar tópicos novos.
+• 09/12/2026 – LLM não ler tudo por padrão: só ser usada automaticamente em tipos específicos de solicitação. Em aberto: a LLM responde em texto livre ou escolhe entre opções.
+• 09/12/2026 – Fazer um MVP no meu Slack e no meu Jira pessoais, usando Ollama, para testar ferramentas, modos e LLM.
+• 09/12/2026 – Refinar tópicos novos a partir do que a Amandinha mandou, usando a IA para extrair palavras-chave e montar o payload e o algoritmo de identificação. Também mapear situações comuns que pedem ferramentas ou automações.
+• 10/12/2026 – Classificar as solicitações em tipos de resposta mais específicos. Exemplo: no tipo "caminho para abrir um card no portal", o bot identifica qual fluxo a pessoa quer e manda o caminho para abrir. Novos fluxos podem ser adicionados de forma personalizada, sem editar o código. Em aberto: analisar se é viável.

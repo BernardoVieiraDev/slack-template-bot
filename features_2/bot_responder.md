@@ -32,3 +32,9 @@ Se o pedido vier sem descrição e com permissões de risco, o bot manda o formu
 **Projeto:** Automatização de processos ITSM (longo prazo)
 
 Quando a aprovação passar pelo bot, ele mesmo avisa o solicitante. Em aberto: o que o usuário já vê na tela dele ao pedir e se o Slack já manda alguma mensagem quando o app é aprovado.
+
+App de aprovações
+• 10/12/2026 – Usar o Cursor no Slack (Cloud Agents) com uma skill que analisa se os escopos de uma solicitação fazem sentido com a descrição, respondendo na thread. Onde fica a skill (em aberto): num repositório próprio que funciona como skill ou numa pasta de skills dentro do repositório do app de aprovações, que o Cursor lê. Quando analisa (em aberto): automaticamente assim que a solicitação chega no canal, ou só quando alguém pede depois.
+• 10/12/2026 – Bot de aprovações: as mensagens no canal chegam separadas umas das outras (a foto de perfil aparece de novo em cada uma). Em aberto: ver se dá para elas aparecerem agrupadas.
+• 10/12/2026 – Bot de aprovações: mostrar a mensagem inteira de uma vez, sem o botão "Read more" que aparece porque a mensagem é muito grande. Em aberto: ver se é possível.
+• 10/12/2026 – Bot de aprovações: no modal, usar as barras laterais coloridas por nível, como já acontece na mensagem (verde para tranquila, amarela, vermelha). Em aberto: ver se é possível.
