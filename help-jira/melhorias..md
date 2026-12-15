@@ -7,3 +7,7 @@
 - Depois mapear quais topicos podem ter automações e pensar
 
 - definir respostas as que já estao prontas e outra. E criar um padrao de formulidade das respostas para não parecer amador
+
+- O bot sinalizar com emoji que ele não conseguiu responder e notificar em um canal para quem responde o help-jira
+
+- pensar em como lidar com topicos novos surgindo. Exemplo vai vir um novo canal de SD e isso vai gerar novas mensagens
