@@ -13,3 +13,18 @@
 - pensar em como lidar com topicos novos surgindo. Exemplo vai vir um novo canal de SD e isso vai gerar novas mensagens
 
 - Fazer com que seja possível desativar o bot no canal via comando no slack. Enfim e ou fazer outras comandos uteis para alterar em tempo de execução até opções automações ou outras coisas. Tudo de util mesmo pensar mt nisso
+
+
+Automação das aprovações
+
+Explicar como funcionam as aprovações, como são separadas por projeto e as especificações de cada um.
+Pedir pra IA analisar o projeto e ver o que dá pra automatizar mais nas aprovações. Se não der pra automatizar, facilitar.
+Ver se o bot consegue rodar automações automaticamente.
+Ver se dá pra criar comandos, por exemplo pra trocar como a aprovação funciona em tempo de execução, sem tirar o bot do ar.
+
+
+Ver quantas mensagens na pratica sao respondidas automaticamente e elimina a necessidade de alguem responder
+
+Quantas sao so "facilitadas"
+
+E quantos ainda precisa
