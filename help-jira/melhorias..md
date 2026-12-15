@@ -11,3 +11,5 @@
 - O bot sinalizar com emoji que ele não conseguiu responder e notificar em um canal para quem responde o help-jira
 
 - pensar em como lidar com topicos novos surgindo. Exemplo vai vir um novo canal de SD e isso vai gerar novas mensagens
+
+- Fazer com que seja possível desativar o bot no canal via comando no slack. Enfim e ou fazer outras comandos uteis para alterar em tempo de execução até opções automações ou outras coisas. Tudo de util mesmo pensar mt nisso
