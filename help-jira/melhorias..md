@@ -1,0 +1,9 @@
+- Tentar chegar em 90% de acerto sem LLM e se nao conseguir tentar com mesmo
+
+- Bot do help jira produzir relatórios mensais sobre tido relavante erros acertos mais tipo de mensagens e etc
+
+- Adicionar funcionalidade/ Lógica de caso o usuário fale que esse é o caso errado ele sugere 2 ou 3 pares próximos para escolher sobre o que se trata (e com essa mecanica chegar em 100% com ele sempre sugerindo o tópico certo entre um dos 2 ou 3) vou ter que pensarnem como fazer essa Lógica para sempre vir os certos se eu crio um sistema de primos entre os tópicos ou so realmente coloco as outras duas opções mais provaveis
+
+- Depois mapear quais topicos podem ter automações e pensar
+
+- definir respostas as que já estao prontas e outra. E criar um padrao de formulidade das respostas para não parecer amador
