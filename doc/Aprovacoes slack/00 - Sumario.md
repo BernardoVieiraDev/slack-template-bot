@@ -9,7 +9,7 @@ Bot que recebe os pedidos de instalação de apps no Slack, classifica o risco d
 Use esta pasta para conferir quais ideias já estão implementadas no projeto em que ela está.
 
 1. Abra o arquivo do tópico e procure no código cada item de "Como saber se está implementado".
-2. Marque só o que encontrar no código e escreva a evidência (arquivo e função). Não marque nada só porque um texto diz que está pronto.
+2. Marque só o que encontrar no código e escreva a evidência (arquivo e função). Não marque nada só porque um texto diz que está pronto. A exceção é a confirmação do dono do projeto, que deve ser citada na evidência.
 3. Atualize primeiro o arquivo do tópico: status, última atualização, itens, evidência e uma linha no histórico.
 4. Depois copie o status e a data para a tabela abaixo. Se houver diferença, vale o arquivo do tópico.
 5. Não altere a seção "Texto original".

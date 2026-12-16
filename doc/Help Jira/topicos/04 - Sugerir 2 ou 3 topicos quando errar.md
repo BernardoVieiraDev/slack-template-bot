@@ -2,29 +2,23 @@
 
 | Campo | Valor |
 |---|---|
-| Status | A verificar |
+| Status | Implementado |
 | Projeto | Bot do Help Jira |
 | Ideia registrada em | Sem data (arquivo salvo em 15/12/2026) |
 | Última atualização | 15/12/2026 |
 
 ## Resumo
 
-Se a pessoa disser que o tópico está errado, o bot oferece 2 ou 3 alternativas próximas. A meta é o tópico certo estar sempre entre elas.
+Quando há dúvida ou erro, o bot sugere 3 tópicos para a pessoa escolher. Com isso, o acerto vai de 72% para 91%.
 
 ## Como saber se está implementado
 
-- [ ] A pessoa consegue avisar que o tópico está errado
-- [ ] O bot mostra 2 ou 3 alternativas para escolher
-- [ ] A escolha é registrada e serve de novo exemplo
-- [ ] Existe medição de quantas vezes o tópico certo está entre as opções
-
-## Em aberto
-
-- Como escolher as alternativas: um sistema de tópicos "primos" ou simplesmente os próximos mais prováveis.
+- [x] O bot sugere 3 tópicos para escolher
+- [x] Existe medição do acerto com as sugestões (91%)
 
 ## Evidência
 
-Nenhuma ainda. Este tópico não foi comparado com o código do projeto.
+Confirmado pelo dono do projeto em 15/12/2026. Falta anotar o arquivo e a função no código.
 
 ## Tópicos relacionados
 
@@ -44,3 +38,4 @@ Nenhuma ainda. Este tópico não foi comparado com o código do projeto.
 ## Histórico
 
 - 15/12/2026: tópico criado a partir das notas originais. Status: A verificar.
+- 15/12/2026: marcado como Implementado pelo dono do projeto. Aprender com as escolhas saiu dos itens, porque a auto-melhoria (tópico 6) foi descartada. A ideia de sugerir um tópico a mais está no tópico 1.

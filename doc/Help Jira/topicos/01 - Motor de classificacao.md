@@ -2,33 +2,34 @@
 
 | Campo | Valor |
 |---|---|
-| Status | A verificar |
+| Status | Parcial |
 | Projeto | Bot do Help Jira |
 | Ideia registrada em | 27/11/2026 |
 | Última atualização | 15/12/2026 |
 
 ## Resumo
 
-Trocar a soma simples de palavras por TF-IDF, bigramas e similaridade de cosseno, com um payload novo gerado das mensagens reais do canal. Meta: 90% de acerto sem LLM.
+Chegar a 100% de acerto com ajuda de LLM. Talvez sugerir um tópico a mais (hoje são 3) e talvez ainda ajustar o algoritmo. Hoje: 72% sem LLM e 91% contando os 3 tópicos sugeridos.
+
+A meta antiga, de 90% sem LLM, foi descartada.
 
 ## Como saber se está implementado
 
-- [ ] O classificador usa TF-IDF com bigramas e similaridade de cosseno (ou outro motor clássico equivalente)
-- [ ] Há tratamento de erro de digitação e variação de palavras (stemming, RapidFuzz ou similar)
-- [ ] Existe nota de corte, e os casos ambíguos vão para confirmação ou fallback
-- [ ] O payload foi gerado a partir das mensagens reais separadas por tópico
-- [ ] Existe teste de acurácia com dados separados dos usados na extração
-- [ ] O acerto medido chegou a 90%
-- [ ] Consumo dentro da meta: menos de 10 ms e cerca de 40 a 80 MB de RAM
+- [ ] A LLM participa da classificação
+- [ ] O acerto medido chegou a 100%
+- [ ] Foi decidido se o bot passa a sugerir 4 tópicos em vez de 3
+- [ ] Foi decidido se o algoritmo ainda será ajustado
 
 ## Em aberto
 
-- Se não chegar a 90% sem LLM, testar com LLM. O documento original proíbe LLM em produção; a nota mais recente abre essa exceção.
-- Classificador supervisionado (SVM ou Naive Bayes) fica para quando houver histórico rotulado.
+- Talvez: sugerir 4 tópicos em vez de 3.
+- Talvez: ajustar o algoritmo (as técnicas estão no texto original).
+- Definir se os 100% valem para o primeiro palpite ou contam os tópicos sugeridos.
+- Definir quando a LLM entra: em toda mensagem ou só nos casos de dúvida (ver tópico 17).
 
 ## Evidência
 
-Nenhuma ainda. Este tópico não foi comparado com o código do projeto.
+Números informados pelo dono do projeto em 15/12/2026: 72% de acerto sem LLM e 91% com os 3 tópicos sugeridos. Ainda não conferido no código.
 
 ## Tópicos relacionados
 
@@ -102,3 +103,4 @@ Nenhuma ainda. Este tópico não foi comparado com o código do projeto.
 ## Histórico
 
 - 15/12/2026: tópico criado a partir das notas originais. Status: A verificar.
+- 15/12/2026: meta trocada de 90% sem LLM para 100% com LLM. A restrição "sem LLM em produção" do texto original deixou de valer. Status: Parcial.

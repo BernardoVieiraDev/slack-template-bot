@@ -9,13 +9,15 @@
 
 ## Resumo
 
-Criar e refinar tópicos a partir do material da Amandinha e preparar o bot para assuntos que ainda vão surgir, como um novo canal de SD.
+Incluir tópicos novos seguindo o `topicos.md`, que já separa os tipos de mensagem por letras e explica como isso vai funcionar.
+
+**Antes de mexer neste tópico, leia o `topicos.md` do projeto.** Ele é a referência; se algo aqui for diferente, vale o que está nele.
 
 ## Como saber se está implementado
 
-- [ ] O material da Amandinha virou tópicos e palavras-chave no payload
-- [ ] Existe um processo para incluir tópicos novos
-- [ ] Os assuntos do novo canal de SD foram mapeados
+- [ ] O payload segue a classificação por letras do `topicos.md`
+- [ ] Todos os tipos de mensagem do `topicos.md` estão no bot
+- [ ] Os assuntos do novo canal de SD foram encaixados nessa classificação
 
 ## Em aberto
 
@@ -23,7 +25,7 @@ Criar e refinar tópicos a partir do material da Amandinha e preparar o bot para
 
 ## Evidência
 
-Nenhuma ainda. Este tópico não foi comparado com o código do projeto.
+Nenhuma ainda. O `topicos.md` não estava na pasta de documentos quando este tópico foi escrito: procure-o no projeto do bot e anote aqui o caminho.
 
 ## Tópicos relacionados
 
@@ -44,3 +46,4 @@ Nenhuma ainda. Este tópico não foi comparado com o código do projeto.
 ## Histórico
 
 - 15/12/2026: tópico criado a partir das notas originais. Status: A verificar.
+- 15/12/2026: `topicos.md` definido como referência.

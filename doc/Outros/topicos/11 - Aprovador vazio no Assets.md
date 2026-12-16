@@ -1,9 +1,9 @@
-# 23 - Aprovador vazio no Assets
+# 11 - Aprovador vazio no Assets
 
 | Campo | Valor |
 |---|---|
 | Status | A verificar |
-| Projeto | Bot do Help Jira |
+| Projeto | Automações do Jira |
 | Ideia registrada em | 01/12/2026 |
 | Última atualização | 15/12/2026 |
 
@@ -20,10 +20,6 @@ Fazer a automação do Jira checar se o centro de custos tem aprovador antes de 
 ## Evidência
 
 Pista: esta mudança é feita nas regras de automação do Jira, então pode não aparecer no código do bot.
-
-## Tópicos relacionados
-
-- [22 - Automação das aprovações por projeto](22%20-%20Automacao%20das%20aprovacoes%20por%20projeto.md)
 
 ## Texto original
 
@@ -77,3 +73,4 @@ Pista: esta mudança é feita nas regras de automação do Jira, então pode nã
 ## Histórico
 
 - 15/12/2026: tópico criado a partir das notas originais. Status: A verificar.
+- 15/12/2026: movido da pasta Help Jira (era o tópico 23) para Outros.

@@ -2,14 +2,14 @@
 
 ## Contexto
 
-Ideias que não são do bot do Help Jira nem do bot de aprovações: o ITSM Assistant (tópicos 1 a 6), o Help Slack, a arquitetura conjunta dos bots e a wiki do time. Se esta pasta for dividida entre projetos, use a coluna Projeto.
+Ideias que não são do bot do Help Jira nem do bot de aprovações: o ITSM Assistant (tópicos 1 a 6), o Help Slack, a arquitetura conjunta dos bots, a wiki do time e as automações do Jira. Se esta pasta for dividida entre projetos, use a coluna Projeto.
 
 ## Instruções para a IA
 
 Use esta pasta para conferir quais ideias já estão implementadas no projeto em que ela está.
 
 1. Abra o arquivo do tópico e procure no código cada item de "Como saber se está implementado".
-2. Marque só o que encontrar no código e escreva a evidência (arquivo e função). Não marque nada só porque um texto diz que está pronto.
+2. Marque só o que encontrar no código e escreva a evidência (arquivo e função). Não marque nada só porque um texto diz que está pronto. A exceção é a confirmação do dono do projeto, que deve ser citada na evidência.
 3. Atualize primeiro o arquivo do tópico: status, última atualização, itens, evidência e uma linha no histórico.
 4. Depois copie o status e a data para a tabela abaixo. Se houver diferença, vale o arquivo do tópico.
 5. Não altere a seção "Texto original".
@@ -40,3 +40,4 @@ Use esta pasta para conferir quais ideias já estão implementadas no projeto em
 | 08 | [Arquitetura conjunta dos três bots](topicos/08%20-%20Arquitetura%20conjunta%20dos%20tres%20bots.md) | Pensar na melhor arquitetura para os bots do Help Jira, do Help Slack e de aprovações, facilitando o trabalho da equipe. | Help Jira, Help Slack e aprovações | A verificar | 15/12/2026 |
 | 09 | [Wiki do time no Confluence](topicos/09%20-%20Wiki%20do%20time%20no%20Confluence.md) | Usar o Confluence como wiki do time e manter um lugar fixo para anotar o que incluir e o que melhorar. | Conhecimento do time | A verificar | 15/12/2026 |
 | 10 | [LLM Wiki do Inter](topicos/10%20-%20LLM%20Wiki%20do%20Inter.md) | Entender como o LLM Wiki do Inter funciona e avaliar se o time precisa de um mais específico. | Conhecimento do time | A verificar | 15/12/2026 |
+| 11 | [Aprovador vazio no Assets](topicos/11%20-%20Aprovador%20vazio%20no%20Assets.md) | Fazer a automação do Jira checar se o centro de custos tem aprovador antes de atribuir. Se estiver vazio, ela comenta no card marcando o solicitante. | Automações do Jira | A verificar | 15/12/2026 |

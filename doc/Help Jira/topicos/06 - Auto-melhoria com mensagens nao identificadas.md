@@ -2,7 +2,7 @@
 
 | Campo | Valor |
 |---|---|
-| Status | A verificar |
+| Status | Descartado |
 | Projeto | Bot do Help Jira |
 | Ideia registrada em | 09/12/2026 |
 | Última atualização | 15/12/2026 |
@@ -37,3 +37,4 @@ Nenhuma ainda. Este tópico não foi comparado com o código do projeto.
 ## Histórico
 
 - 15/12/2026: tópico criado a partir das notas originais. Status: A verificar.
+- 15/12/2026: ideia descartada pelo dono do projeto: é demais para a etapa atual.

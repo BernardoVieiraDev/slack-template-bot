@@ -19,7 +19,7 @@ A LLM não lê tudo por padrão: só entra automaticamente em tipos específicos
 ## Em aberto
 
 - A LLM responde em texto livre ou escolhe entre opções.
-- O documento do motor (tópico 1) proíbe LLM em produção; confirmar qual regra vale.
+- Como conciliar o uso restrito com a meta de 100% com LLM do tópico 1: a LLM entra em toda mensagem ou só nos casos de dúvida.
 
 ## Evidência
 
@@ -39,3 +39,4 @@ Nenhuma ainda. Este tópico não foi comparado com o código do projeto.
 ## Histórico
 
 - 15/12/2026: tópico criado a partir das notas originais. Status: A verificar.
+- 15/12/2026: o uso de LLM em produção foi aceito (ver tópico 1). O teste com Ollama (tópico 18) foi descartado.

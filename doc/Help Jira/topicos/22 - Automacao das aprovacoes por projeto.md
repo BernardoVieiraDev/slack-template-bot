@@ -30,7 +30,6 @@ Nenhuma ainda. Este tópico não foi comparado com o código do projeto.
 - [02 - Reconhecer o projeto citado](02%20-%20Reconhecer%20o%20projeto%20citado.md)
 - [12 - Comandos no Slack em tempo real](12%20-%20Comandos%20no%20Slack%20em%20tempo%20real.md)
 - [14 - Automações do Jira como ferramentas](14%20-%20Automacoes%20do%20Jira%20como%20ferramentas.md)
-- [23 - Aprovador vazio no Assets](23%20-%20Aprovador%20vazio%20no%20Assets.md)
 
 ## Texto original
 
@@ -46,3 +45,4 @@ Nenhuma ainda. Este tópico não foi comparado com o código do projeto.
 ## Histórico
 
 - 15/12/2026: tópico criado a partir das notas originais. Status: A verificar.
+- 15/12/2026: removido o link para "Aprovador vazio no Assets", que foi para a pasta Outros.
